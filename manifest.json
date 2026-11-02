@@ -1,0 +1,23 @@
+{
+  "name": "爆発 N2：180 天日语演进舱",
+  "short_name": "爆発 N2",
+  "description": "从五十音到 N2 的 180 天日语学习应用，内容和进度都保存在本机。",
+  "id": "n2-bakuhatsu",
+  "start_url": "./dashboard/",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "lang": "zh-CN",
+  "background_color": "#f9f1ea",
+  "theme_color": "#cf3a2a",
+  "categories": ["education"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "今日任务", "url": "./dashboard/", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "单词卡", "url": "./dashboard/cards/", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
